@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:33:15.377Z",
-  "day": "2026-12-19",
+  "generated": "2026-12-19T19:51:11.757Z",
+  "day": "2026-12-20",
   "pieces": [
     {
       "slug": "never-lead-anywhere",
@@ -67,7 +67,7 @@
         }
       },
       "latest": {
-        "age_days": 58.58,
+        "age_days": 59.55,
         "source": "pull",
         "metrics": {
           "likes": 0,
@@ -195,7 +195,7 @@
         }
       },
       "latest": {
-        "age_days": 58.58,
+        "age_days": 59.55,
         "source": "pull",
         "metrics": {
           "views": 131,
@@ -327,7 +327,7 @@
         }
       },
       "latest": {
-        "age_days": 58.58,
+        "age_days": 59.55,
         "source": "pull",
         "metrics": {
           "views": 28,
@@ -386,17 +386,17 @@
     },
     {
       "platform": "instagram",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "text": "followers 1 · reach 0 · views 0 · link taps 0 · accounts engaged 0"
     },
     {
       "platform": "youtube",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "text": "views 28"
     }
   ],
   "stalled": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "groups": []
   },
   "groups": [],
