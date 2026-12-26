@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T21:20:42.175Z",
-  "day": "2026-12-26",
+  "generated": "2026-12-26T20:09:29.456Z",
+  "day": "2026-12-27",
   "pieces": [
     {
       "slug": "never-lead-anywhere",
@@ -67,7 +67,7 @@
         }
       },
       "latest": {
-        "age_days": 65.61,
+        "age_days": 66.56,
         "source": "pull",
         "metrics": {
           "likes": 0,
@@ -327,7 +327,7 @@
         }
       },
       "latest": {
-        "age_days": 65.61,
+        "age_days": 66.56,
         "source": "pull",
         "metrics": {
           "views": 28,
@@ -381,7 +381,7 @@
   "account": [
     {
       "platform": "bluesky",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "text": "followers 19"
     },
     {
@@ -391,12 +391,12 @@
     },
     {
       "platform": "youtube",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "text": "views 28"
     }
   ],
   "stalled": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "groups": []
   },
   "groups": [],
